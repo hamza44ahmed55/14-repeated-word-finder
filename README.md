@@ -16,7 +16,7 @@ map a spell checker keeps its frequency list in, the same map a search index use
 for its terms, and the same map behind the "repeated words" pass in an editor's
 style check.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/14-repeated-word-finder/
 
 ## What it does
 
